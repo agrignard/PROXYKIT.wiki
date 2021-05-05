@@ -2,7 +2,7 @@ Welcome to the PROXYKIT wiki!
 
 ## Documentation for COMOKIT-Proxykit
 
-1. Download the COMOKIT project from: https://github.com/COMOKIT/COMOKIT-Model/releases/tag/v1.0.1
+1. Download the COMOKIT Model from: https://github.com/COMOKIT/COMOKIT-Model/releases/tag/v1.0.1
 1. Import this project inside GAMA
 1. Download  COMOKIT-Proxykit
 1. Import this new project in GAMA
